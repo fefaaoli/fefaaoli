@@ -16,7 +16,5 @@ Desenvolvedora e estudante de **Informática Biomédica na FMRP-USP**. Gosto de 
 | [**Integrah**](https://github.com/fefaaoli/integrah) | Gestão do ecossistema tecnológico hospitalar, com decisões guiadas por dados |
 | [**EasySeq**](https://github.com/fefaaoli/easyseq) | Interface em React para explorar e visualizar dados de scRNA-seq |
 | [**Sistema RAD**](https://github.com/fefaaoli/SistemaRAD) | Atribuição de horários de aulas da FEA-RP/USP · Node.js, MySQL e Docker |
-| [**Âncora**](https://github.com/fefaaoli/ancora-app) | App de autocuidado e rotina: check-in diário, treinos e alimentação |
-| [**MindCity**](https://github.com/fefaaoli/MindCity) | Produtividade gamificada, com assistente de IA |
 
 <sub>Também contribuo com plugins e temas WordPress de portais de informação em saúde.</sub>
