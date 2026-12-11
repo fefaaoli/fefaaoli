@@ -11,7 +11,6 @@ Desenvolvedora e estudante de **Informática Biomédica na FMRP-USP**. Gosto de 
 
 #### Projetos em destaque
 
-| | |
 |---|---|
 | [**Integrah**](https://github.com/fefaaoli/integrah) | Gestão do ecossistema tecnológico hospitalar, com decisões guiadas por dados |
 | [**EasySeq**](https://github.com/fefaaoli/easyseq) | Interface em React para explorar e visualizar dados de scRNA-seq |
